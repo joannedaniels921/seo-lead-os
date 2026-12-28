@@ -1,0 +1,23 @@
+# Privacy blocklist example
+#
+# 1. Copy this file to .privacy-blocklist.local.txt (gitignored).
+#      Windows:      Copy-Item .privacy-blocklist.example.txt .privacy-blocklist.local.txt
+#      macOS, Linux: cp .privacy-blocklist.example.txt .privacy-blocklist.local.txt
+# 2. Replace the sample terms with your real private terms, one per line.
+# 3. scripts/secret_scan.py then blocks any commit that contains one of them.
+#
+# Matching ignores case and uses whole words. Lines starting with # are ignored.
+# Never put real terms in this example file, because it is public.
+
+# Client domains
+private-client.example
+
+# Client and agency names
+Example Private Client LLC
+Example Agency Name
+
+# Personal names
+Example Person
+
+# Local folder names
+example-client-folder

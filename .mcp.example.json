@@ -1,0 +1,37 @@
+{
+  "mcpServers": {
+    "google-search-console": {
+      "command": "YOUR_GSC_MCP_COMMAND",
+      "args": [],
+      "env": {
+        "GOOGLE_APPLICATION_CREDENTIALS": "${YOUR_GSC_CREDENTIALS_PATH}"
+      }
+    },
+    "google-analytics-4": {
+      "command": "YOUR_GA4_MCP_COMMAND",
+      "args": [],
+      "env": {
+        "GOOGLE_APPLICATION_CREDENTIALS": "${YOUR_GA4_CREDENTIALS_PATH}"
+      }
+    },
+    "google-keyword-planner": {
+      "command": "YOUR_KEYWORD_PLANNER_MCP_COMMAND",
+      "args": [],
+      "env": {
+        "GOOGLE_ADS_CONFIGURATION_FILE_PATH": "${YOUR_GOOGLE_ADS_CONFIG_PATH}"
+      }
+    },
+    "browser-crawler": {
+      "command": "YOUR_BROWSER_MCP_COMMAND",
+      "args": [],
+      "env": {}
+    },
+    "google-sheets-export": {
+      "command": "YOUR_SHEETS_MCP_COMMAND",
+      "args": [],
+      "env": {
+        "GOOGLE_APPLICATION_CREDENTIALS": "${YOUR_SHEETS_CREDENTIALS_PATH}"
+      }
+    }
+  }
+}

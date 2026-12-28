@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <!-- Fictional sample. Compared with crawl-export.sample.csv, these gaps are intentional:
+       /blog/garbage-disposal-jam/ is live and indexable but missing here and has no internal links (orphan).
+       /thank-you/ is noindexed, /drains/ redirects and /promo-2020/ is a 404, so none belongs here.
+       /blog/old-coupon-2019/ and /blog/drain-smell-tips/ stay listed until pruning is approved. -->
+  <url><loc>https://apexvalleyplumbing.example/</loc></url>
+  <url><loc>https://apexvalleyplumbing.example/services/drain-cleaning/</loc></url>
+  <url><loc>https://apexvalleyplumbing.example/services/water-heater-repair/</loc></url>
+  <url><loc>https://apexvalleyplumbing.example/blog/why-drains-smell/</loc></url>
+  <url><loc>https://apexvalleyplumbing.example/blog/drain-smell-tips/</loc></url>
+  <url><loc>https://apexvalleyplumbing.example/blog/drain-cleaning-cost/</loc></url>
+  <url><loc>https://apexvalleyplumbing.example/blog/water-heater-leaking/</loc><lastmod>2026-02-27</lastmod></url>
+  <url><loc>https://apexvalleyplumbing.example/blog/old-coupon-2019/</loc></url>
+  <url><loc>https://apexvalleyplumbing.example/blog/pipe-noise/</loc></url>
+  <url><loc>https://apexvalleyplumbing.example/about/</loc></url>
+  <url><loc>https://apexvalleyplumbing.example/contact/</loc></url>
+</urlset>

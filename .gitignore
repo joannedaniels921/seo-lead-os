@@ -1,0 +1,31 @@
+# Private client workspaces
+clients/
+exports/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+.mcp.json
+.claude/settings.local.json
+.privacy-blocklist.local.txt
+*.local.md
+*.pem
+*.key
+
+# Python and OS files
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# Screenshots, documents and spreadsheets often contain client data.
+# To publish a safe documentation image later, add an exact exception below
+# these rules, for example: !docs/assets/diagram.png
+# Then update forbidden_path() in scripts/secret_scan.py, which also blocks them.
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.pdf
+*.xlsx

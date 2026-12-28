@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "status": "locked",
+  "fictional_sample": true,
+  "client_slug": "apex-plumbing",
+  "public_name": "Apex Valley Plumbing",
+  "legal_name": "[MISSING_DATA: legal name]",
+  "business_type": "Plumber",
+  "website": "https://apexvalleyplumbing.example",
+  "nap": {
+    "name": "Apex Valley Plumbing",
+    "address": "Service-area business in Austin, TX, street address hidden",
+    "phone": "(512) 555-0142"
+  },
+  "email": "info@apexvalleyplumbing.example",
+  "hours": ["Monday to Friday, 08:00 to 17:00"],
+  "services": ["Drain cleaning", "Water heater repair"],
+  "services_not_offered": ["Septic tank pumping"],
+  "service_areas": ["Austin, TX"],
+  "brand_terms": ["apex valley plumbing", "apex plumbing"],
+  "profiles": [],
+  "policies": [
+    "The customer approves the scope and price before work starts.",
+    "Extra work gets a separate price and a separate approval.",
+    "The technician runs water with the customer present before leaving."
+  ],
+  "verified_claims": [
+    {
+      "type": "license",
+      "value": "Fictional sample license record",
+      "source": "Fictional owner confirmation for this example",
+      "verified_on": "2026-03-02",
+      "status": "confirmed"
+    },
+    {
+      "type": "insurance",
+      "value": "",
+      "source": "",
+      "verified_on": "",
+      "status": "unverified"
+    }
+  ],
+  "confirmed_by": "Owner role, fictional sample",
+  "locked_on": "2026-03-02"
+}

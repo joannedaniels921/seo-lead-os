@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0",
+  "status": "draft",
+  "client_slug": "{{CLIENT_SLUG}}",
+  "public_name": "[MISSING_DATA: public business name]",
+  "legal_name": "[MISSING_DATA: legal name]",
+  "business_type": "[MISSING_DATA: business type]",
+  "website": "{{WEBSITE}}",
+  "nap": {
+    "name": "[MISSING_DATA: public business name]",
+    "address": "[MISSING_DATA: address or hidden service-area setting]",
+    "phone": "[MISSING_DATA: main phone]"
+  },
+  "email": "[MISSING_DATA: public email]",
+  "hours": [],
+  "services": [],
+  "services_not_offered": [],
+  "service_areas": [],
+  "brand_terms": [],
+  "profiles": [],
+  "verified_claims": [],
+  "confirmed_by": "[MISSING_DATA: approver]",
+  "locked_on": "[MISSING_DATA: date]"
+}

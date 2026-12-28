@@ -1,0 +1,2 @@
+# LF everywhere, so shell scripts and tests work in a Windows clone.
+* text=auto eol=lf

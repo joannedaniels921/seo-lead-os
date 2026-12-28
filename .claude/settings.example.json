@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "defaultMode": "default",
+    "allow": [
+      "Read(./**)",
+      "Glob",
+      "Grep"
+    ],
+    "ask": [
+      "Bash",
+      "PowerShell",
+      "Edit",
+      "Write",
+      "WebFetch"
+    ],
+    "deny": [
+      "Read(~/.claude/**)",
+      "Edit(~/.claude/**)",
+      "Read(~/.ssh/**)",
+      "Read(./.env)",
+      "Read(./.env.*)",
+      "Read(./.mcp.json)",
+      "Bash(git push:*)",
+      "Bash(gh repo create:*)",
+      "PowerShell(git push:*)",
+      "PowerShell(gh repo create:*)"
+    ]
+  }
+}

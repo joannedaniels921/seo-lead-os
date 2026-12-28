@@ -1,0 +1,16 @@
+url,status_code,indexable,canonical,title,word_count,inlinks,redirect_target,last_modified,page_type,primary_topic,referring_domains
+https://apexvalleyplumbing.example/,200,true,https://apexvalleyplumbing.example/,Apex Valley Plumbing,620,11,,2026-01-12,home,brand,9
+https://apexvalleyplumbing.example/services/drain-cleaning/,200,true,https://apexvalleyplumbing.example/services/drain-cleaning/,Drain Cleaning,540,8,,2025-11-03,service,drain cleaning,4
+https://apexvalleyplumbing.example/services/water-heater-repair/,200,true,https://apexvalleyplumbing.example/services/water-heater-repair/,Water Heater Repair,610,7,,2025-12-10,service,water heater repair,2
+https://apexvalleyplumbing.example/blog/why-drains-smell/,200,true,https://apexvalleyplumbing.example/blog/why-drains-smell/,Why Drains Smell,930,4,,2025-10-20,blog,drain odor,5
+https://apexvalleyplumbing.example/blog/drain-smell-tips/,200,true,https://apexvalleyplumbing.example/blog/drain-smell-tips/,Drain Smell Tips,240,1,,2021-04-02,blog,drain odor,2
+https://apexvalleyplumbing.example/blog/drain-cleaning-cost/,200,true,https://apexvalleyplumbing.example/blog/drain-cleaning-cost/,Drain Cleaning Cost,880,3,,2025-09-15,blog,drain cleaning cost,1
+https://apexvalleyplumbing.example/blog/old-coupon-2019/,200,true,https://apexvalleyplumbing.example/blog/old-coupon-2019/,2019 Coupon,90,0,,2019-03-01,blog,coupons,0
+https://apexvalleyplumbing.example/blog/water-heater-leaking/,200,true,https://apexvalleyplumbing.example/blog/water-heater-leaking/,"Water Heater Leaking? Causes, Risks and Next Steps",760,3,,2026-02-27,blog,water heater leak,0
+https://apexvalleyplumbing.example/blog/garbage-disposal-jam/,200,true,https://apexvalleyplumbing.example/blog/garbage-disposal-jam/,"Garbage Disposal ""Humming"" but Not Spinning",520,0,,2023-05-09,blog,garbage disposal,0
+https://apexvalleyplumbing.example/thank-you/,200,false,https://apexvalleyplumbing.example/thank-you/,Thank You,60,1,,2024-08-01,,,0
+https://apexvalleyplumbing.example/blog/pipe-noise/,200,true,https://apexvalleyplumbing.example/blog/pipe-noise/,Why Pipes Make Noise,310,1,,2022-06-18,blog,pipe noise,
+https://apexvalleyplumbing.example/promo-2020/,404,false,,,,0,,,,,3
+https://apexvalleyplumbing.example/drains/,301,false,,,,2,https://apexvalleyplumbing.example/services/drain-cleaning/,,,,1
+https://apexvalleyplumbing.example/about/,200,true,https://apexvalleyplumbing.example/about/,About,350,10,,2025-08-01,about,brand,1
+https://apexvalleyplumbing.example/contact/,200,true,https://apexvalleyplumbing.example/contact/,Contact,180,11,,2025-08-01,contact,contact,0
